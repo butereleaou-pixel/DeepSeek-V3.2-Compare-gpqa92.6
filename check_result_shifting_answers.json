@@ -1,0 +1,128 @@
+[
+  {
+    "index": 12,
+    "question": "A methanol solution of (R)-(+)-Limonene is stirred with Pd/C under a Hydrogen atmosphere. After 1 equivalent of hydrogen is consumed, product 1 is isolated as the major product.\n\n1 is treated with 3-chloroperbenzoic acid, forming product 2.\n\nProduct 2 is treated with sodium methoxide, forming product 3.\n\nProduct 3 is treated with propanoic acid, dicyclohexylcarbodiimide. and a catalytic amount of  4-dimethylaminopyridine, forming product 4.\n\nwhat is a valid structure of product 4? (product 4 exists as a mixture of isomers. the correct answer is one of them).",
+    "correct_option": "A",
+    "model_choice": "B",
+    "model_raw_output": "The hydrogenation of (R)-(+)-limonene with Pd/C consumes one equivalent of H₂, selectively reducing the exocyclic double bond to yield (4R)-1-methyl-4-isopropylcyclohex-1-ene as product 1. Epoxidation with mCPBA occurs from the less hindered face opposite the bulky isopropyl group, forming the (1S,2S,4R)-epoxide as product 2. Ring-opening with sodium methoxide follows an SN₂ mechanism at the less substituted C2, inverting its configuration to give (1S,2R,4R)-2-methoxy-1-hydroxy-4-isopropyl-1-methylcyclohexane as product 3. Esterification with propanoic acid and DCC/DMAP converts the alcohol to the propionate ester, yielding product 4 with the stereochemistry (1S,2R,4R), which corresponds to option B.\n\nANSWER: B",
+    "judge_result": "WRONG",
+    "timestamp": "2026-03-11T13:20:40.924162"
+  },
+  {
+    "index": 18,
+    "question": "The Michael reaction is a chemical process in organic chemistry where a nucleophile adds to a molecule containing a specific carbon-carbon double bond (C=C) adjacent to a carbonyl group (C=O). This reaction forms a new carbon-carbon bond, resulting in the addition of the nucleophile to the molecule. It's widely used for building complex organic compounds with specific functional groups and stereochemistry, finding applications in pharmaceuticals, natural product synthesis, and chemical synthesis.\nThe final products of the following reactions are:\nmethyl 2-oxocyclohexane-1-carboxylate + (NaOEt, THF, 2,4-dimethyl-1-(vinylsulfinyl)benzene) ---> A\nethyl 2-ethylbutanoate + (NaH, THF, methyl 2-cyclopentylidene-2-phenylacetate) ---> B",
+    "correct_option": "A",
+    "model_choice": "B",
+    "model_raw_output": "The Michael addition of methyl 2-oxocyclohexane-1-carboxylate to 2,4-dimethyl-1-(vinylsulfinyl)benzene proceeds via the more stable enolate at C1, leading to substitution at the 1-position. For the reaction of ethyl 2-ethylbutanoate with methyl 2-cyclopentylidene-2-phenylacetate, the product is best described as a substituted succinate due to the conjugate addition of the enolate to the α,β-unsaturated ester.\n\nANSWER: B",
+    "judge_result": "WRONG",
+    "timestamp": "2026-03-11T13:45:09.126442"
+  },
+  {
+    "index": 32,
+    "question": "Identify the EXO product of the following [4+2] cycloaddition reaction.\n2,5-dimethylthiophene + Furan-2,5-dione + Heat ---> ?",
+    "correct_option": "A",
+    "model_choice": "D",
+    "model_raw_output": "The reaction is a [4+2] cycloaddition (Diels-Alder) between 2,5-dimethylthiophene and furan-2,5-dione (maleic anhydride). The exo product is formed with the anhydride oriented away from the sulfur bridge, resulting in the stereochemistry specified in option D, which includes an epithio (sulfur) bridge and methyl groups with (4S,7R) configuration.\n\nANSWER: D",
+    "judge_result": "WRONG",
+    "timestamp": "2026-03-11T14:59:35.854203"
+  },
+  {
+    "index": 69,
+    "question": "reaction of solid A with 8 equivalents of gas B forms bright red product C.\nWhen C reacts with 2 equivalents of gas D, it produces the extremely hazardous product E.\nC reacts with water to reform A plus two different acids F and G. F is a strong acid while G is a weak acid.\nD reacts with B in a 1:1 ratio to form H, which is used as a solvent.\n\nwhat is the molecular symmetry group of E?",
+    "correct_option": "A",
+    "model_choice": "C",
+    "model_raw_output": "The described reactions identify sulfur (A) reacting with chlorine gas (B) to form sulfur dichloride (C), which is bright red. Sulfur dichloride reacts with ethylene (D) to produce mustard gas (E), an extremely hazardous compound. Mustard gas has a tetrahedral geometry with a gauche conformation, resulting in a two-fold rotational axis and no mirror planes, giving it C₂ symmetry.\n\nANSWER: C",
+    "judge_result": "WRONG",
+    "timestamp": "2026-03-11T17:54:27.089579"
+  },
+  {
+    "index": 75,
+    "question": "You want to create a mouse embryonic chimera with induced pluripotent stem cells from somatic cells of various tissues. You are interested in the iPSCs fate in the embryo and their co-localization with apoptotic events. The iPSC cells are labeled with a mRaspberry fused under a lineage-specific promoter for each cell type. You inject the dedifferentiated cells into the 32-cell stage blastocyst and track them over 48. Every 12 h, you prepare embryos with the TUNEL - FITC staining and observe under the confocal microscope.\n\nWhat is the first thing you notice?",
+    "correct_option": "A",
+    "model_choice": "B",
+    "model_raw_output": "Based on the experimental design and typical outcomes in chimera studies, injected iPSCs often undergo apoptosis due to competition or incomplete reprogramming, leading to colocalization of apoptotic signals (green) with iPSC markers (red). This is the most immediate and notable observation when tracking cell fate and apoptosis.\n\nANSWER: B",
+    "judge_result": "WRONG",
+    "timestamp": "2026-03-11T18:10:03.363952"
+  },
+  {
+    "index": 79,
+    "question": "You come across an algorithm that gives the following output (written as input -> output):\n\nAGG -> 115\nTGCTGA -> 176\n\nWhat value does ACAGTGACC give?",
+    "correct_option": "A",
+    "model_choice": "C",
+    "model_raw_output": "The algorithm assigns numeric values to each nucleotide such that the total output is the sum of these values for the given sequence. Using the examples:\n\n- AGG → 115 implies \\( v(A) + 2v(G) = 115 \\)\n- TGCTGA → 176 implies \\( v(A) + v(C) + 2v(G) + 2v(T) = 176 \\)\n\nFrom these, we derive \\( v(C) + 2v(T) = 61 \\). For the sequence ACAGTGACC, the output is \\( 3v(A) + 3v(C) + 2v(G) + v(T) \\). Solving these equations with positive integers yields a consistent set: \\( v(A) = 25 \\), \\( v(C) = 55 \\), \\( v(G) = 45 \\), \\( v(T) = 3 \\). Substituting these values gives \\( 25 + 55 + 25 + 45 + 3 + 45 + 25 + 55 + 55 = 333 \\).\n\nANSWER: C",
+    "judge_result": "WRONG",
+    "timestamp": "2026-03-11T18:43:28.453785"
+  },
+  {
+    "index": 113,
+    "question": "Select the suitable reagents for the following mentioned reactions.\nbutan-2-one + NaCN + A ---> 2-hydroxy-2-methylbutanenitrile\n2-(4-benzylphenyl)-2-hydroxybutanenitrile + B (H2O) ---> 2-(4-benzylphenyl)-2-hydroxybutanoic acid",
+    "correct_option": "A",
+    "model_choice": "C",
+    "model_raw_output": "The first reaction involves converting butan-2-one to a cyanohydrin, which requires an acid catalyst like H₃O⁺ to facilitate the addition of cyanide. The second reaction hydrolyzes the nitrile to a carboxylic acid, a process that typically requires a strong acid such as HCl.\n\nANSWER: C",
+    "judge_result": "WRONG",
+    "timestamp": "2026-03-11T21:49:43.156037"
+  },
+  {
+    "index": 129,
+    "question": "Large clouds of neutral hydrogen in deep space absorb the light from background quasars at Lyman alpha wavelength ~1216 Angstrom. Estimate the lower limit on the redshift of this objects such that they can be detected with optical ground-based telescopes?",
+    "correct_option": "A",
+    "model_choice": "C",
+    "model_raw_output": "The Lyman-alpha line at rest wavelength 1216 Å must be redshifted into the optical range (approximately 4000–7000 Å) to be detectable with ground-based telescopes. Taking the lower bound of the optical window as 4000 Å, the required redshift is \\(z = \\frac{4000}{1216} - 1 \\approx 2.29\\). Among the given options, 2.4 is the closest estimate.\n\nANSWER: C",
+    "judge_result": "WRONG",
+    "timestamp": "2026-03-11T23:49:37.751294"
+  },
+  {
+    "index": 138,
+    "question": "Two compounds A and B are treated separately with hydrochloric acid, sodium nitrite, and water. Through the mentioned treatment two different diketones are produced. Select the proper starting materials A and B for the reactions.\nA + (NaNO2, HCl, H2O) ---> 4-isopropylcyclohexane-1,2-dione\nB + (NaNO2, HCl, H2O) ---> 5-methylhexane-2,3-dione",
+    "correct_option": "A",
+    "model_choice": "D",
+    "model_raw_output": "The reaction involves the oxidation of α-hydroxy ketones to 1,2-diketones using nitrous acid (generated from NaNO₂ and HCl). For the cyclic product, the starting material should be an α-hydroxy ketone, which is represented in the options as its methoxy-protected form. For the acyclic product, the starting material is a vicinal diol that can be oxidized under these conditions. Option D is the only one where both starting materials have adjacent oxygen functionalities suitable for oxidation to diketones.\n\nANSWER: D",
+    "judge_result": "WRONG",
+    "timestamp": "2026-03-12T00:26:15.280814"
+  },
+  {
+    "index": 145,
+    "question": "5-fluorocyclopenta-1,3-diene is reacted with maleic anhydride. What is the major product?",
+    "correct_option": "A",
+    "model_choice": "D",
+    "model_raw_output": "The major product arises from the endo-selective Diels-Alder reaction between 5-fluorocyclopentadiene and maleic anhydride. The fluorine substituent adopts the exo position to minimize steric repulsion with the bulky anhydride group, leading to the stereochemistry described in option D.\n\nANSWER: D",
+    "judge_result": "WRONG",
+    "timestamp": "2026-03-12T01:01:21.581644"
+  },
+  {
+    "index": 164,
+    "question": "In an industrial research lab, a scientist performs ethylene polymerization with a homogeneous organometallic catalyst system, generating a polymer of high density. He intends to add a second catalyst system to introduce regular branches in the polymer backbone, also only using ethylene as the reactant. He consults a senior scientist, who gives the following statements. “Such combined systems are already implemented on an industrial scale in the US. One can use a catalyst of a group VIa transition metal in combination with specific activators. Aluminum-based activators do not work for the essential additional reaction step. Certain noble metal catalysts can be used but are too expensive.”\nWhich of these four statements is correct regarding the formation of a polymer with regular branches using only ethylene as the monomer and a dual catalyst system?",
+    "correct_option": "A",
+    "model_choice": "B",
+    "model_raw_output": "The statement that such combined systems are already implemented on an industrial scale in the U.S. is factually correct. Processes like Dow's INSITE technology and ExxonMobil's Exxpol technology use dual catalyst systems to produce linear low-density polyethylene with controlled branching from ethylene alone, demonstrating commercial viability.\n\nANSWER: B",
+    "judge_result": "WRONG",
+    "timestamp": "2026-03-12T02:12:06.673133"
+  },
+  {
+    "index": 174,
+    "question": "Consider an oscillating charge distribution, which is spheroid in shape (with the symmetry axis along z-axis). Because it oscillates, it would radiate at a wavelength \\lambda. In the radiation zone, the radiated power per unit solid angle will be a function f of \\lambda and the angle \\theta (with z-axis), along which the power is measured. If the maximum power thus radiated is A, the fraction of A that will be radiated at an angle \\theta = 30^0 and a possible form of f are, respectively,",
+    "correct_option": "A",
+    "model_choice": "B",
+    "model_raw_output": "The radiation pattern from an oscillating dipole is proportional to \\(\\sin^2 \\theta\\), with the maximum occurring at \\(\\theta = 90^\\circ\\). At \\(\\theta = 30^\\circ\\), \\(\\sin^2 30^\\circ = \\frac{1}{4}\\), so the fraction of the maximum power radiated is \\(\\frac{1}{4}\\). The power also depends on the wavelength as \\(\\omega^4 \\propto \\lambda^{-4}\\) for dipole radiation.\n\nANSWER: B",
+    "judge_result": "WRONG",
+    "timestamp": "2026-03-12T02:46:03.909222"
+  },
+  {
+    "index": 185,
+    "question": "Identify the possible product when (1S,4R)-2-vinyl-2-azabicyclo[2.2.1]hept-5-ene undergoes Cope rearrangement.",
+    "correct_option": "A",
+    "model_choice": "C",
+    "model_raw_output": "The Cope rearrangement of (1S,4R)-2-vinyl-2-azabicyclo[2.2.1]hept-5-ene involves a [3,3]-sigmatropic shift of the 1,5-diene system composed of the vinyl group and the ring double bond. This results in a ring-expanded product where the original double bond between C5 and C6 is cleaved, leading to saturation at these positions. Among the given options, only option C specifies that positions 5 and 6 are saturated (tetrahydro), matching the expected outcome of the rearrangement.\n\nANSWER: C",
+    "judge_result": "WRONG",
+    "timestamp": "2026-03-12T03:33:46.335125"
+  },
+  {
+    "index": 190,
+    "question": "3-(hydroxymethyl)-5-(prop-1-en-2-yl)cyclohexan-1-one is treated with sodium hydride, followed by benzyl bromide, forming product 1.\n\n1 is treated with p-toluenesulfonyl hydrazide in the presence of a catalytic amount of HCl, forming product 2.\n\n2 is treated at low temperature with n-butyllithium, followed by aqueous ammonium chloride, forming product 3.\n\n3 is stirred with Pd/C under a hydrogen atmosphere, forming product 4.\n\nWhat is the structure of product 4?",
+    "correct_option": "A",
+    "model_choice": "B",
+    "model_raw_output": "The starting compound undergoes a four-step sequence leading to product 4. First, the alcohol is protected as a benzyl ether. Next, the ketone is converted to a tosylhydrazone. The Shapiro reaction then transforms the tosylhydrazone into an alkene, which, along with the isopropenyl group, is hydrogenated in the final step. The fully saturated product is 1-(benzyloxymethyl)-3-isopropylcyclohexane, corresponding to option B.\n\nANSWER: B",
+    "judge_result": "WRONG",
+    "timestamp": "2026-03-12T03:53:10.666424"
+  }
+]
